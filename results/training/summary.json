@@ -1,0 +1,22 @@
+{
+  "data": "data/teamtrack",
+  "cache": "data/reid_cache",
+  "out": "runs/reid",
+  "epochs": 25,
+  "lr": 0.00035,
+  "wd": 0.0005,
+  "p": 16,
+  "k": 4,
+  "every": 25,
+  "patience": 6,
+  "seed": 0,
+  "best_val_mAP": 0.605318777750723,
+  "n_train_ids": 1936,
+  "n_val_ids": 418,
+  "n_train_crops": 63597,
+  "n_val_crops": 13723,
+  "crops_per_view": {
+    "side": 30355,
+    "top": 33242
+  }
+}
