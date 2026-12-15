@@ -1,8 +1,5 @@
 # dataset and caches (download TeamTrack from Kaggle, see README)
 /data/
-# raw run outputs; the results worth showing are copied into results/
-/runs/
 __pycache__/
 .pytest_cache/
 ~$*
-/report/
