@@ -16,8 +16,8 @@ Every ~4 seconds the agents reason and message each other. See [results/agent_me
 | | |
 |---|---|
 | Side detector / top detector, mAP50 | 0.945 / 0.793 |
-| Correct player IDs across the two views | 97.5% / 98.9% / 98.8% |
-| How often a player's number changes | 0.4% / 1.0% / 0.6% |
+| Correct player IDs across the two views | 96.0% / 98.9% / 98.8% |
+| How often a player's number changes | 1.1% / 1.0% / 0.6% |
 | Homography median error (fully automatic) | 11.4 / 7.6 / 7.4 px |
 
 - Demo video: [results/demo.mp4](results/demo.mp4)

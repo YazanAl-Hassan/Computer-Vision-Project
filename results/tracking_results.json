@@ -4,11 +4,11 @@
     "drone_frame_offset": 42791,
     "homography_error_px": 11.4,
     "frames": 750,
-    "cross_view_id_accuracy": 0.9746,
-    "matched_pairs": 12594,
-    "side_recall_detector_only": 0.8155,
-    "side_recall_with_top_agent": 0.879,
-    "id_switch_rate": 0.0044
+    "cross_view_id_accuracy": 0.9595,
+    "matched_pairs": 13694,
+    "side_recall_detector_only": 0.8968,
+    "side_recall_with_top_agent": 0.9193,
+    "id_switch_rate": 0.0114
   },
   "20220220_1_1800_1830": {
     "aligned": true,

@@ -63,7 +63,7 @@ THINK_EVERY = 125                   # the agents think and talk once every 125 f
 FIRST_THINK = 24                    # ...starting at this frame, once they have seen something
 MAX_MESSAGE_CHARS = 220
 
-CONFIDENCE = dict(start=0.25, low=0.15, high=0.45)   # camera agents: minimum YOLO confidence to accept a player
+CONFIDENCE = dict(start=0.15, low=0.10, high=0.20)   # camera agents: minimum YOLO confidence to accept a player
 MATCH_DISTANCE = dict(start=70, low=50, high=100)    # coordinator: max px between a side detection and its track
 
 # --- coordinator: tracking the players -------------------------------------------------------------------------------
@@ -78,6 +78,8 @@ NEW_PLAYER_MIN_GAP = 40             # a new number is only created this far (px)
 COAST_FRAMES = 8                    # an unseen player is predicted and still drawn for this many frames
 VELOCITY_SMOOTHING = 0.8            # weight of the old velocity when updating a player's velocity
 MAX_SPEED = 25                      # px per frame; a faster jump is not a real movement, so velocity is reset
+OFFSET_SMOOTHING = 0.7              # weight of the old value when updating a player's top-minus-side offset
+MAX_SIDE_STEP = 12                  # px per frame a player may move when only the side camera sees them
 
 # --- coordinator: drawing a player that only the top camera sees -----------------------------------------------------
 SIZE_SAMPLES = 2000                 # how many recent side boxes are used to learn "box height at this depth"
@@ -312,10 +314,18 @@ class Coordinator:
         on_side = self.match(self.tracks, side_pts,
                              lambda t: self.match_distance + SIDE_RADIUS_GROWTH * min(t["age"], SIDE_GROWTH_FRAMES))
 
-        # 4) update each track: from the top camera if it saw the player, else the side camera, else predict
+        # 4) update each track: from the top camera if it saw the player, else the side camera, else predict.
+        #    The homography is a bit off at any given spot, so we learn each player's top-minus-side offset while both
+        #    cameras see them and apply it when only the side camera does. Without it the box jumps between the two.
         for t in self.tracks:
             k = t["id"]
-            seen_at = top_pts[on_top[k]] if k in on_top else side_pts[on_side[k]] if k in on_side else None
+            offset = t.get("offset", np.zeros(2))
+            if k in on_top and k in on_side:
+                t["offset"] = OFFSET_SMOOTHING * offset + (1 - OFFSET_SMOOTHING) * (top_pts[on_top[k]] - side_pts[on_side[k]])
+            seen_at = top_pts[on_top[k]] if k in on_top else side_pts[on_side[k]] + offset if k in on_side else None
+            if k not in on_top and seen_at is not None:   # side camera alone may only move a player a plausible distance
+                step, limit = seen_at - t["p"], MAX_SIDE_STEP * (t["age"] + 1)
+                seen_at = t["p"] + step * min(1, limit / max(np.linalg.norm(step), 1e-9))
             if seen_at is None:
                 t["p"], t["age"] = t["p"] + t["v"] * (t["age"] < COAST_FRAMES), t["age"] + 1
             else:
