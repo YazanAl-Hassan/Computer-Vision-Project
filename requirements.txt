@@ -1,9 +1,5 @@
-torch>=2.1
-torchvision>=0.16
+torch
 numpy
 scipy
 opencv-python
-matplotlib
-kaggle
-python-docx
-pytest
+ultralytics

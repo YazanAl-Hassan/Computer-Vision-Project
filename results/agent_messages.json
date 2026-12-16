@@ -1,0 +1,113 @@
+{
+  "clip": "20220220_1_1710_1740",
+  "messages": [
+    {
+      "frame": 24,
+      "agent": "side-camera",
+      "confidence": 0.3,
+      "message": "Raising confidence to reduce false detections."
+    },
+    {
+      "frame": 24,
+      "agent": "top-camera",
+      "confidence": 0.3,
+      "message": "Raising confidence to reduce false detections."
+    },
+    {
+      "frame": 24,
+      "agent": "coordinator",
+      "match_distance": 75.0,
+      "message": "Slightly increased to 75, balancing false detections and fill-ins."
+    },
+    {
+      "frame": 149,
+      "agent": "side-camera",
+      "confidence": 0.35,
+      "message": "Balancing detections and false positives."
+    },
+    {
+      "frame": 149,
+      "agent": "top-camera",
+      "confidence": 0.35,
+      "message": "Adjusting to 75 players, watch for false positives."
+    },
+    {
+      "frame": 149,
+      "agent": "coordinator",
+      "match_distance": 80.0,
+      "message": "Increasing to 80, watch for false positives."
+    },
+    {
+      "frame": 274,
+      "agent": "side-camera",
+      "confidence": 0.4,
+      "message": "Raising confidence to 0.4 to reduce detections."
+    },
+    {
+      "frame": 274,
+      "agent": "top-camera",
+      "confidence": 0.4,
+      "message": "Raising confidence to 0.4 to reduce false positives."
+    },
+    {
+      "frame": 274,
+      "agent": "coordinator",
+      "match_distance": 85.0,
+      "message": "Increased distance to 85, hoping to better match hidden players."
+    },
+    {
+      "frame": 399,
+      "agent": "side-camera",
+      "confidence": 0.4,
+      "message": "Increasing threshold, expect fewer detections."
+    },
+    {
+      "frame": 399,
+      "agent": "top-camera",
+      "confidence": 0.4,
+      "message": "Raising threshold, expect fewer detections."
+    },
+    {
+      "frame": 399,
+      "agent": "coordinator",
+      "match_distance": 90.0,
+      "message": "Increasing distance to better match players"
+    },
+    {
+      "frame": 524,
+      "agent": "side-camera",
+      "confidence": 0.35,
+      "message": "Lowered confidence to catch more players"
+    },
+    {
+      "frame": 524,
+      "agent": "top-camera",
+      "confidence": 0.35,
+      "message": "Lowered confidence to catch more players"
+    },
+    {
+      "frame": 524,
+      "agent": "coordinator",
+      "match_distance": 95.0,
+      "message": "Increased to 95.0 to match more players, see if it improves tracking"
+    },
+    {
+      "frame": 649,
+      "agent": "side-camera",
+      "confidence": 0.4,
+      "message": "Trying higher confidence to match players"
+    },
+    {
+      "frame": 649,
+      "agent": "top-camera",
+      "confidence": 0.4,
+      "message": "Boosted confidence to match more players"
+    },
+    {
+      "frame": 649,
+      "agent": "coordinator",
+      "match_distance": 90.0,
+      "message": "Lowered distance to match more players"
+    }
+  ]
+}
