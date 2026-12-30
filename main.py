@@ -51,7 +51,7 @@ VIDEO_FPS = 29.97                   # true frame rate of both cameras
 YOLO_ARCHITECTURE = "yolo11n.yaml"  # nano model, trained from scratch
 EPOCHS = 25
 IMAGE_SIZE = 960                    # tiles are resized to this for training and detection
-BATCH_SIZE = 8
+BATCH_SIZE = 8                      # It also lets the model correct itself more often.
 FRAMES_PER_CLIP = dict(train=6, val=3)   # how many frames we take from every clip to build the dataset
 SKIP_LAST_FRAMES = 30               # don't sample from the very end of a clip
 
@@ -148,6 +148,8 @@ def boxes_of(csv):
             columns.setdefault(f"{t}-{p}", {})[a] = i
     idx = {k: [c[a] for a in ("bb_left", "bb_top", "bb_width", "bb_height")] for k, c in columns.items()}
     return [{k: row[i] for k, i in idx.items() if not np.isnan(row[i]).any()} for row in data]
+    # result[0]          # frame 1: all 22 players
+    # result[0]["0-1"]   # frame 1, team 0, player 1  →  [4007, 539, 27, 42]
 
 
 def tiles(view, shape):
@@ -155,6 +157,8 @@ def tiles(view, shape):
     (cols, rows), top = VIEWS[view]["tiles"], VIEWS[view]["crop_top"]
     h, w = (shape[0] - top) // rows, shape[1] // cols
     return [(i * w, top + j * h, w, h) for j in range(rows) for i in range(cols)]
+    # So here we basically want to resize so that the yolo model can detect it and we take the different veiws and place the shapes we extract.
+    # it returns lists of [(0, 360, 2166, 640)]
 
 
 def foot(boxes):
@@ -182,7 +186,8 @@ def overlap(a, b):
 # =====================================================================================================================
 # TRAINING  -  one detector per view
 # =====================================================================================================================
-def make_dataset(view):
+def make_dataset(view): # make_dataset turns the videos into pictures YOLO can learn from.
+    # here we basically take each side from the tiles(view, shape) funtions we then make a contour box around each player and give each player a center to track
     """Cut frames into tiles and write them in YOLO format (done once, then reused)."""
     root = (CACHE / view).resolve()
     if not (root / "data.yaml").exists():
@@ -191,8 +196,8 @@ def make_dataset(view):
                 (root / sub / split).mkdir(parents=True, exist_ok=True)
             for clip, (video, csv) in files(view, split).items():
                 gt, cap = boxes_of(csv), cv2.VideoCapture(video)
-                for f in np.linspace(0, len(gt) - SKIP_LAST_FRAMES, n).astype(int):   # n frames spread over the clip
-                    cap.set(cv2.CAP_PROP_POS_FRAMES, f)
+                for f in np.linspace(0, len(gt) - SKIP_LAST_FRAMES, n).astype(int):   # n frames spread over the clip. Take one frame, and decide where to cut
+                    cap.set(cv2.CAP_PROP_POS_FRAMES, f) # Gets the frame from the video
                     ok, img = cap.read()
                     if not ok:
                         continue
