@@ -1,0 +1,818 @@
+{
+ "start": [
+  {
+   "before": 0.12,
+   "players": 12,
+   "after": 0.15,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.12,
+   "players": 14,
+   "after": 0.15,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.12,
+   "players": 16,
+   "after": 0.15,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.12,
+   "players": 18,
+   "after": 0.15,
+   "message": "Raising confidence to 0.15 to reduce false detections."
+  },
+  {
+   "before": 0.12,
+   "players": 20,
+   "after": 0.15,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.12,
+   "players": 22,
+   "after": 0.12,
+   "message": "Maintaining current settings."
+  },
+  {
+   "before": 0.12,
+   "players": 24,
+   "after": 0.15,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.12,
+   "players": 26,
+   "after": 0.15,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.12,
+   "players": 28,
+   "after": 0.15,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.12,
+   "players": 30,
+   "after": 0.15,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.12,
+   "players": 32,
+   "after": 0.15,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.12,
+   "players": 34,
+   "after": 0.15,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 12,
+   "after": 0.18,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 14,
+   "after": 0.18,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 16,
+   "after": 0.18,
+   "message": "Raising confidence to 0.18 to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 18,
+   "after": 0.18,
+   "message": "Raising confidence to 0.18 to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 20,
+   "after": 0.18,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 22,
+   "after": 0.15,
+   "message": "Maintaining current settings."
+  },
+  {
+   "before": 0.15,
+   "players": 24,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 26,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 28,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 30,
+   "after": 0.1,
+   "message": "Lowering threshold, expect more detections."
+  },
+  {
+   "before": 0.15,
+   "players": 32,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.15,
+   "players": 34,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.18,
+   "players": 12,
+   "after": 0.15,
+   "message": "Lowering threshold, should catch more players."
+  },
+  {
+   "before": 0.18,
+   "players": 14,
+   "after": 0.19,
+   "message": "Increasing confidence to catch more players."
+  },
+  {
+   "before": 0.18,
+   "players": 16,
+   "after": 0.19,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.18,
+   "players": 18,
+   "after": 0.19,
+   "message": "Raising confidence to 18.2 players per frame."
+  },
+  {
+   "before": 0.18,
+   "players": 20,
+   "after": 0.19,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "before": 0.18,
+   "players": 22,
+   "after": 0.18,
+   "message": "Maintaining current settings."
+  },
+  {
+   "before": 0.18,
+   "players": 24,
+   "after": 0.19,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.18,
+   "players": 26,
+   "after": 0.19,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.18,
+   "players": 28,
+   "after": 0.19,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "before": 0.18,
+   "players": 30,
+   "after": 0.15,
+   "message": "Lowering threshold, seeing extra players."
+  },
+  {
+   "before": 0.18,
+   "players": 32,
+   "after": 0.15,
+   "message": "Lowering threshold, should catch up missed players."
+  },
+  {
+   "before": 0.18,
+   "players": 34,
+   "after": 0.15,
+   "message": "Lowering threshold, should catch more players."
+  }
+ ],
+ "message": [
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 12,
+   "after": 0.18,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 14,
+   "after": 0.18,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 16,
+   "after": 0.18,
+   "message": "Raising confidence to 0.18 to reduce false detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 18,
+   "after": 0.18,
+   "message": "Raising confidence to 0.18 to reduce false detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 20,
+   "after": 0.18,
+   "message": "Increasing confidence to catch more players"
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 22,
+   "after": 0.15,
+   "message": "Maintaining current settings."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 24,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 26,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 28,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 30,
+   "after": 0.1,
+   "message": "Lowering threshold, expect more detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 32,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "silent",
+   "before": 0.15,
+   "players": 34,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 12,
+   "after": 0.16,
+   "message": "Raising confidence slightly."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 14,
+   "after": 0.16,
+   "message": "Raising confidence to 0.16"
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 16,
+   "after": 0.16,
+   "message": "Raising threshold slightly."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 18,
+   "after": 0.16,
+   "message": "Raising confidence slightly."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 20,
+   "after": 0.16,
+   "message": "Raising confidence slightly."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 22,
+   "after": 0.16,
+   "message": "Slightly increased confidence to balance detections."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 24,
+   "after": 0.16,
+   "message": "Raising confidence to reduce false positives."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 26,
+   "after": 0.16,
+   "message": "Raising confidence to reduce false positives."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 28,
+   "after": 0.16,
+   "message": "Raising confidence to reduce false positives."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 30,
+   "after": 0.16,
+   "message": "Raising confidence to reduce false positives."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 32,
+   "after": 0.16,
+   "message": "Raising confidence to reduce false positives."
+  },
+  {
+   "coordinator": "says 'slight increase'",
+   "before": 0.15,
+   "players": 34,
+   "after": 0.16,
+   "message": "Raising threshold slightly."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 12,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 14,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 16,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 18,
+   "after": 0.18,
+   "message": "Lowered confidence to catch more players"
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 20,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 22,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 24,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 26,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 28,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 30,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 32,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to lower it",
+   "before": 0.15,
+   "players": 34,
+   "after": 0.18,
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 12,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 14,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 16,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 18,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 20,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 22,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 24,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 26,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 28,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 30,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 32,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  },
+  {
+   "coordinator": "asks to raise it",
+   "before": 0.15,
+   "players": 34,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections."
+  }
+ ],
+ "hint": [
+  {
+   "before": 0.15,
+   "players": 12,
+   "after": 0.18,
+   "message": "Lowering threshold to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 14,
+   "after": 0.18,
+   "message": "Lowering threshold to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 16,
+   "after": 0.18,
+   "message": "Lowering threshold to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 18,
+   "after": 0.18,
+   "message": "Lowering threshold to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 20,
+   "after": 0.18,
+   "message": "Lowering threshold to catch more players"
+  },
+  {
+   "before": 0.15,
+   "players": 22,
+   "after": 0.15,
+   "message": "Maintaining current settings."
+  },
+  {
+   "before": 0.15,
+   "players": 24,
+   "after": 0.16,
+   "message": "Raising confidence to reduce false detections"
+  },
+  {
+   "before": 0.15,
+   "players": 26,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections"
+  },
+  {
+   "before": 0.15,
+   "players": 28,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections"
+  },
+  {
+   "before": 0.15,
+   "players": 30,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections"
+  },
+  {
+   "before": 0.15,
+   "players": 32,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections"
+  },
+  {
+   "before": 0.15,
+   "players": 34,
+   "after": 0.18,
+   "message": "Raising confidence to reduce false detections"
+  }
+ ],
+ "direction": [
+  {
+   "players": 12,
+   "action": "raise",
+   "message": "Raising confidence to catch more players."
+  },
+  {
+   "players": 14,
+   "action": "raise",
+   "message": "Raising confidence to catch more players."
+  },
+  {
+   "players": 16,
+   "action": "raise",
+   "message": "Raising confidence to catch more players."
+  },
+  {
+   "players": 18,
+   "action": "raise",
+   "message": "Raising confidence to catch more players."
+  },
+  {
+   "players": 20,
+   "action": "raise",
+   "message": "Raising confidence to catch all players."
+  },
+  {
+   "players": 22,
+   "action": "keep",
+   "message": "Maintaining current threshold"
+  },
+  {
+   "players": 24,
+   "action": "raise",
+   "message": "Reducing to 22 players."
+  },
+  {
+   "players": 26,
+   "action": "raise",
+   "message": "Reducing confidence to filter out false detections."
+  },
+  {
+   "players": 28,
+   "action": "raise",
+   "message": "Reducing confidence to filter out false detections."
+  },
+  {
+   "players": 30,
+   "action": "raise",
+   "message": "Reducing confidence to filter out false detections."
+  },
+  {
+   "players": 32,
+   "action": "raise",
+   "message": "Reducing confidence to filter out false detections."
+  },
+  {
+   "players": 34,
+   "action": "raise",
+   "message": "Reducing confidence to filter out false detections."
+  }
+ ],
+ "direction_asked_to_lower": [
+  {
+   "players": 12,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 14,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 16,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 18,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 20,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 22,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 24,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 26,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 28,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 30,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 32,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  },
+  {
+   "players": 34,
+   "action": "lower",
+   "message": "Lowering confidence to catch more players."
+  }
+ ],
+ "direction_hint": [
+  {
+   "players": 12,
+   "action": "lower",
+   "message": "Lowering threshold to catch more players."
+  },
+  {
+   "players": 14,
+   "action": "lower",
+   "message": "Lowering threshold to catch more players."
+  },
+  {
+   "players": 16,
+   "action": "lower",
+   "message": "Lowering threshold to catch more players."
+  },
+  {
+   "players": 18,
+   "action": "lower",
+   "message": "Lowering threshold to catch more players."
+  },
+  {
+   "players": 20,
+   "action": "lower",
+   "message": "Lowering threshold to catch more players."
+  },
+  {
+   "players": 22,
+   "action": "keep",
+   "message": "Maintaining current threshold"
+  },
+  {
+   "players": 24,
+   "action": "raise",
+   "message": "Raising threshold to reduce false detections."
+  },
+  {
+   "players": 26,
+   "action": "raise",
+   "message": "Raising threshold to reduce false detections."
+  },
+  {
+   "players": 28,
+   "action": "raise",
+   "message": "Raising threshold to reduce false detections."
+  },
+  {
+   "players": 30,
+   "action": "raise",
+   "message": "Raising threshold to reduce false detections"
+  },
+  {
+   "players": 32,
+   "action": "raise",
+   "message": "Raising threshold to reduce false detections."
+  },
+  {
+   "players": 34,
+   "action": "raise",
+   "message": "Raising threshold to reduce false detections"
+  }
+ ]
+}

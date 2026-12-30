@@ -1,0 +1,69 @@
+{
+ "total": {
+  "dashed": 5363,
+  "on_a_player": 5221,
+  "on_the_right_player": 5051
+ },
+ "clips": [
+  {
+   "clip": "20220220_1_1680_1710",
+   "dashed": 103,
+   "on_a_player": 102,
+   "on_the_right_player": 93
+  },
+  {
+   "clip": "20220220_1_1710_1740",
+   "dashed": 1038,
+   "on_a_player": 1038,
+   "on_the_right_player": 992
+  },
+  {
+   "clip": "20220220_1_1740_1770",
+   "dashed": 1109,
+   "on_a_player": 1109,
+   "on_the_right_player": 1101
+  },
+  {
+   "clip": "20220220_1_1770_1800",
+   "dashed": 382,
+   "on_a_player": 382,
+   "on_the_right_player": 341
+  },
+  {
+   "clip": "20220220_1_1800_1830",
+   "dashed": 101,
+   "on_a_player": 40,
+   "on_the_right_player": 37
+  },
+  {
+   "clip": "20220220_1_1830_1860",
+   "dashed": 172,
+   "on_a_player": 101,
+   "on_the_right_player": 100
+  },
+  {
+   "clip": "20220220_1_1860_1890",
+   "dashed": 417,
+   "on_a_player": 408,
+   "on_the_right_player": 377
+  },
+  {
+   "clip": "20220220_1_1890_1920",
+   "dashed": 8,
+   "on_a_player": 8,
+   "on_the_right_player": 8
+  },
+  {
+   "clip": "20220220_1_1920_1950",
+   "dashed": 1286,
+   "on_a_player": 1286,
+   "on_the_right_player": 1259
+  },
+  {
+   "clip": "20220220_1_1950_1980",
+   "dashed": 747,
+   "on_a_player": 747,
+   "on_the_right_player": 743
+  }
+ ]
+}
