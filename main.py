@@ -157,8 +157,8 @@ def tiles(view, shape):
     (cols, rows), top = VIEWS[view]["tiles"], VIEWS[view]["crop_top"]
     h, w = (shape[0] - top) // rows, shape[1] // cols
     return [(i * w, top + j * h, w, h) for j in range(rows) for i in range(cols)]
-    # So here we basically want to resize so that the yolo model can detect it and we take the different veiws and place the shapes we extract.
-    # it returns lists of [(0, 360, 2166, 640)]
+    # Decides where to cut the frame, so the players don't become too small when YOLO resizes it.
+    # Returns a list of pieces (x, y, width, height), for example (0, 360, 2166, 640)
 
 
 def foot(boxes):
@@ -187,7 +187,8 @@ def overlap(a, b):
 # TRAINING  -  one detector per view
 # =====================================================================================================================
 def make_dataset(view): # make_dataset turns the videos into pictures YOLO can learn from.
-    # here we basically take each side from the tiles(view, shape) funtions we then make a contour box around each player and give each player a center to track
+    # Takes frames, cuts them using tiles(), and saves each piece as an image.
+    # The true player boxes come from boxes_of(). We save them in a text file in YOLO's format.
     """Cut frames into tiles and write them in YOLO format (done once, then reused)."""
     root = (CACHE / view).resolve()
     if not (root / "data.yaml").exists():
