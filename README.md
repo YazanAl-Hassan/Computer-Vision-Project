@@ -21,7 +21,6 @@ Every ~4 seconds the agents reason and message each other. See [results/agent_me
 | Homography median error (fully automatic) | 11.4 / 7.6 / 7.4 px |
 
 - Demo video: [results/demo.mp4](results/demo.mp4)
-- Interim report: [results/report/Milestone2_Interim_Report.pdf](results/report/Milestone2_Interim_Report.pdf)
 - Training logs and plots: [results/side](results/side), [results/top](results/top)
 
 ## Run it
